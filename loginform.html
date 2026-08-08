@@ -1,0 +1,107 @@
+html>
+<head>
+    <title>KL UNIVERSITY Registration Form</title>
+</head>
+<body>
+
+    <!-- Colors updated using basic font tags -->
+    <h2 align="center"><font color="blue">KL UNIVERSITY</font></h2>
+    <h3 align="center"><font color="green">STUDENT REGISTRATION FORM</font></h3>
+
+    <form>
+        <!-- border="1" adds the outer and inner borders for the entire form -->
+        <table align="center" border="1" cellpadding="10" cellspacing="0">
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="student_name"></td>
+            </tr>
+            <tr>
+                <td>Email ID:</td>
+                <td><input type="email" name="student_email"></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+              w  <td><input type="password" name="student_pass"></td>
+            </tr>
+            <tr>
+                <td>Mobile Number:</td>
+                <td><input type="text" name="mobile"></td>
+            </tr>
+            <tr>
+                <td>Date of Birth:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </td>
+            </tr>
+            <tr>
+                <td>Course:</td>
+                <td>
+                    <select name="course">
+                        <option value="B.Tech">B.Tech</option>
+                        <option value="M.Tech">M.Tech</option>
+                        <option value="MBA">MBA</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Branch:</td>
+                <td>
+                    <select name="branch">
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="MECH">MECH</option>
+                        <option value="CIVIL">CIVIL</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Languages Known:</td>
+                <td>
+                    <input type="checkbox" name="lang" value="English"> English
+                    <input type="checkbox" name="lang" value="Telugu"> Telugu
+                    <input type="checkbox" name="lang" value="Hindi"> Hindi
+                </td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td><textarea name="address" rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td>Upload Photo:</td>
+                <td><input type="file" name="photo"></td>
+            </tr>
+            <tr>
+                <td>Upload Resume:</td>
+                <td><input type="file" name="resume"></td>
+            </tr>
+            <tr>
+                <td>Country:</td>
+                <td>
+                    <select name="country">
+                        <option value="">--Select Country--</option>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Germany">Germany</option>
+                        <option value="Japan">Japan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
